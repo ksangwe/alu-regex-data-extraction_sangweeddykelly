@@ -1,0 +1,247 @@
+{
+  "summary": {
+    "emails_found": 17,
+    "credit_cards_found": 12,
+    "urls_found": 16,
+    "phones_found": 12,
+    "suspicious_urls": 2
+  },
+  "results": {
+    "emails": [
+      {
+        "masked_value": "****@alueducation.com",
+        "category": "alu_staff"
+      },
+      {
+        "masked_value": "****@alumni.alueducation.com",
+        "category": "alu_alumni"
+      },
+      {
+        "masked_value": "****@gmail.com",
+        "category": "external"
+      },
+      {
+        "masked_value": "****@si.alueducation.com",
+        "category": "alu_si"
+      },
+      {
+        "masked_value": "****@alueducation.com",
+        "category": "alu_staff"
+      },
+      {
+        "masked_value": "****@alueducation.com",
+        "category": "alu_staff"
+      },
+      {
+        "masked_value": "****@university.edu",
+        "category": "external"
+      },
+      {
+        "masked_value": "****@alueducation.com",
+        "category": "alu_staff"
+      },
+      {
+        "masked_value": "****@alumni.alueducation.com",
+        "category": "alu_alumni"
+      },
+      {
+        "masked_value": "****@si.alueducation.com",
+        "category": "alu_si"
+      },
+      {
+        "masked_value": "****@alueducation.com",
+        "category": "alu_staff"
+      },
+      {
+        "masked_value": "****@gmail.com",
+        "category": "external"
+      },
+      {
+        "masked_value": "****@alueducation.com",
+        "category": "alu_staff"
+      },
+      {
+        "masked_value": "****@alumni.alueducation.com",
+        "category": "alu_alumni"
+      },
+      {
+        "masked_value": "****@alueducation.com",
+        "category": "alu_staff"
+      },
+      {
+        "masked_value": "****@personal.co.ke",
+        "category": "external"
+      },
+      {
+        "masked_value": "****@internal.alueducation.com",
+        "category": "external"
+      }
+    ],
+    "credit_cards": [
+      {
+        "masked_value": "**** **** **** 1111",
+        "network": "Visa",
+        "luhn_valid": true
+      },
+      {
+        "masked_value": "**** **** **** 0004",
+        "network": "Mastercard",
+        "luhn_valid": true
+      },
+      {
+        "masked_value": "**** **** **** 8431",
+        "network": "Amex",
+        "luhn_valid": true
+      },
+      {
+        "masked_value": "**** **** **** 1881",
+        "network": "Visa",
+        "luhn_valid": true
+      },
+      {
+        "masked_value": "**** **** **** 9424",
+        "network": "Discover",
+        "luhn_valid": true
+      },
+      {
+        "masked_value": "**** **** **** 5100",
+        "network": "Mastercard",
+        "luhn_valid": true
+      },
+      {
+        "masked_value": "**** **** **** 0366",
+        "network": "Visa",
+        "luhn_valid": true
+      },
+      {
+        "masked_value": "**** **** **** 9903",
+        "network": "Mastercard",
+        "luhn_valid": true
+      },
+      {
+        "masked_value": "**** **** **** 1111",
+        "network": "Visa",
+        "luhn_valid": true
+      },
+      {
+        "masked_value": "**** **** **** 1111",
+        "network": "Visa",
+        "luhn_valid": true
+      },
+      {
+        "masked_value": "**** **** **** 0004",
+        "network": "Mastercard",
+        "luhn_valid": true
+      },
+      {
+        "masked_value": "**** **** **** 0005",
+        "network": "Amex",
+        "luhn_valid": true
+      }
+    ],
+    "urls": [
+      {
+        "value": "https://www.alueducation.com/students/profile?id=10042",
+        "suspicious": false
+      },
+      {
+        "value": "https://alumni.alueducation.com/profiles/jokafor",
+        "suspicious": false
+      },
+      {
+        "value": "http://si.alueducation.com/projects/lina-mbeki-2025",
+        "suspicious": false
+      },
+      {
+        "value": "https://carlosferreira.dev/portfolio",
+        "suspicious": false
+      },
+      {
+        "value": "https://medium.com/@carlosferreira/my-alu-journey",
+        "suspicious": false
+      },
+      {
+        "value": "https://github.com/aisha-traore",
+        "suspicious": false
+      },
+      {
+        "value": "https://totally-legit-bank.ru/login?redirect=steal_creds",
+        "suspicious": true
+      },
+      {
+        "value": "https://www.linkedin.com/in/fatima-alhassan-alu",
+        "suspicious": false
+      },
+      {
+        "value": "https://davidnkemdirim.co.uk/about",
+        "suspicious": false
+      },
+      {
+        "value": "https://si.alueducation.com/showcase/2025/ngo-huong",
+        "suspicious": false
+      },
+      {
+        "value": "https://samuel-acheampong.github.io",
+        "suspicious": false
+      },
+      {
+        "value": "https://real-site.com/?q=",
+        "suspicious": false
+      },
+      {
+        "value": "https://evil.com",
+        "suspicious": true
+      },
+      {
+        "value": "https://priya-portfolio.vercel.app/home",
+        "suspicious": false
+      },
+      {
+        "value": "https://www.linkedin.com/in/omar-sy-alu2023",
+        "suspicious": false
+      },
+      {
+        "value": "https://medium.com/@gracewanjiku",
+        "suspicious": false
+      }
+    ],
+    "phone_numbers": [
+      {
+        "value": "+250 788 123 456"
+      },
+      {
+        "value": "+234 801 234 5678"
+      },
+      {
+        "value": "+351 91 234 56 78"
+      },
+      {
+        "value": "0788-456-789"
+      },
+      {
+        "value": "+1 (415) 555-0199"
+      },
+      {
+        "value": "+971 50 123 4567"
+      },
+      {
+        "value": "+44 20 7946 0958"
+      },
+      {
+        "value": "+84 90 123 45 67"
+      },
+      {
+        "value": "+233 24 456 7890"
+      },
+      {
+        "value": "+91 98765 43210"
+      },
+      {
+        "value": "+221 77 456 89 01"
+      },
+      {
+        "value": "+254 712 345 678"
+      }
+    ]
+  }
+}
