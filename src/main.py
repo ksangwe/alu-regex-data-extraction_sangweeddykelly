@@ -55,13 +55,15 @@ def mask_email(email):
 
 def mask_cc(number):
     """
-    Show only the last 4 digits of a credit card number.
-    Example: 4111 1111 1111 1111  ->  **** **** **** 1111
-    Strips spaces first so the digit count is reliable.
+    Mask a credit card number, showing only the last 4 digits.
+    The mask length matches the real digit count so a 15-digit Amex
+    is not misrepresented as a 16-digit card.
+    Example: 4111 1111 1111 1111 -> ************1111
+             3782 822463 10005   -> ***********0005
     """
-    digits = re.sub(r'\s+', '', number)
+    digits = re.sub(r'\D', '', number)
     if len(digits) >= 4:
-        return '**** **** **** ' + digits[-4:]
+        return '*' * (len(digits) - 4) + digits[-4:]
     return '****'
 
 
@@ -133,6 +135,7 @@ CC_PATTERN = re.compile(
     r'|5[1-5][0-9]{2}[\s\-]?[0-9]{4}[\s\-]?[0-9]{4}[\s\-]?[0-9]{4}'  
     r'|3[47][0-9]{2}[\s\-]?[0-9]{6}[\s\-]?[0-9]{5}'                
     r'|6011[\s\-]?[0-9]{4}[\s\-]?[0-9]{4}[\s\-]?[0-9]{4}'          
+    r')'
     r'\b'
 )
 
@@ -344,11 +347,15 @@ def main():
 
     print('[INFO] Extracting data from input file...')
 
+    # Defensive step: strip injected markup, SQL comment markers and null
+    # bytes before any extraction runs. The raw file is never trusted.
+    safe_text = sanitise(raw_text)
+
     results = {
-        'emails':        extract_emails(raw_text),
-        'credit_cards':  extract_credit_cards(raw_text),
-        'urls':          extract_urls(raw_text),
-        'phone_numbers': extract_phones(raw_text),
+        'emails':        extract_emails(safe_text),
+        'credit_cards':  extract_credit_cards(safe_text),
+        'urls':          extract_urls(safe_text),
+        'phone_numbers': extract_phones(safe_text),
     }
 
     # Summary counts

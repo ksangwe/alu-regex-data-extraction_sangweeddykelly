@@ -1,7 +1,7 @@
 {
   "summary": {
     "emails_found": 17,
-    "credit_cards_found": 12,
+    "credit_cards_found": 11,
     "urls_found": 16,
     "phones_found": 12,
     "suspicious_urls": 2
@@ -79,62 +79,57 @@
     ],
     "credit_cards": [
       {
-        "masked_value": "**** **** **** 1111",
+        "masked_value": "************1111",
         "network": "Visa",
         "luhn_valid": true
       },
       {
-        "masked_value": "**** **** **** 0004",
+        "masked_value": "************0004",
         "network": "Mastercard",
         "luhn_valid": true
       },
       {
-        "masked_value": "**** **** **** 8431",
+        "masked_value": "***********8431",
         "network": "Amex",
         "luhn_valid": true
       },
       {
-        "masked_value": "**** **** **** 1881",
+        "masked_value": "************1881",
         "network": "Visa",
         "luhn_valid": true
       },
       {
-        "masked_value": "**** **** **** 9424",
+        "masked_value": "************9424",
         "network": "Discover",
         "luhn_valid": true
       },
       {
-        "masked_value": "**** **** **** 5100",
+        "masked_value": "************5100",
         "network": "Mastercard",
         "luhn_valid": true
       },
       {
-        "masked_value": "**** **** **** 0366",
+        "masked_value": "************0366",
         "network": "Visa",
         "luhn_valid": true
       },
       {
-        "masked_value": "**** **** **** 9903",
+        "masked_value": "************9903",
         "network": "Mastercard",
         "luhn_valid": true
       },
       {
-        "masked_value": "**** **** **** 1111",
+        "masked_value": "************1111",
         "network": "Visa",
         "luhn_valid": true
       },
       {
-        "masked_value": "**** **** **** 1111",
-        "network": "Visa",
-        "luhn_valid": true
-      },
-      {
-        "masked_value": "**** **** **** 0004",
+        "masked_value": "************0004",
         "network": "Mastercard",
         "luhn_valid": true
       },
       {
-        "masked_value": "**** **** **** 0005",
+        "masked_value": "***********0005",
         "network": "Amex",
         "luhn_valid": true
       }
@@ -185,7 +180,7 @@
         "suspicious": false
       },
       {
-        "value": "https://real-site.com/?q=",
+        "value": "https://real-site.com/?q=document.location=",
         "suspicious": false
       },
       {
